@@ -237,7 +237,7 @@ function App() {
               <p className="section-eyebrow text-blue-200">Start a conversation</p>
               <h2 className="mt-3 text-3xl font-bold tracking-[-0.035em] sm:text-4xl">Don’t be sold… start a conversation.</h2>
               <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-blue-100">Tell us what you want to achieve. We’ll identify the clearest next step.</p>
-              <a href="mailto:hello@marketingnova.com" className="cta-button mt-7 inline-flex rounded-md bg-white px-6 py-3 text-sm font-bold text-blue-700">hello@marketingnova.com</a>
+              <a href="mailto:marketingnova@info.com" className="cta-button mt-7 inline-flex rounded-md bg-white px-6 py-3 text-sm font-bold text-blue-700">marketingnova@info.com</a>
             </div>
           </div>
         </section>
@@ -246,7 +246,7 @@ function App() {
       <footer className="bg-slate-950 text-slate-300">
         <div className="mx-auto grid max-w-6xl gap-8 px-5 py-14 sm:px-8 md:grid-cols-4">
           <div><p className="text-lg font-bold text-white">Marketing Nova</p><p className="mt-4 text-xs leading-6 text-slate-400">Digital strategy, marketing, and creative for brands ready to grow.</p></div>
-          {[['Company', ['Home', 'About', 'Services', 'Contact']], ['Services', ['SEO', 'Paid Media', 'Social Media', 'Web Development']], ['Contact', ['hello@marketingnova.com', 'Strategy calls', 'Project enquiries']]].map(([heading, links]) => <div key={heading}><p className="text-xs font-bold uppercase tracking-[0.16em] text-blue-300">{heading}</p><ul className="mt-4 space-y-3 text-xs text-slate-400">{links.map((link) => <li key={link}>{link}</li>)}</ul></div>)}
+          {[['Company', ['Home', 'About', 'Services', 'Contact']], ['Services', ['SEO', 'Paid Media', 'Social Media', 'Web Development']], ['Contact', ['marketingnova@info.com', 'Strategy calls', 'Project enquiries']]].map(([heading, links]) => <div key={heading}><p className="text-xs font-bold uppercase tracking-[0.16em] text-blue-300">{heading}</p><ul className="mt-4 space-y-3 text-xs text-slate-400">{links.map((link) => <li key={link}>{link.includes('@') ? <a href={`mailto:${link}`} className="transition-colors hover:text-blue-300">{link}</a> : link}</li>)}</ul></div>)}
         </div>
         <div className="border-t border-white/10"><div className="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-5 text-[11px] text-slate-500 sm:px-8 md:flex-row md:justify-between"><p>© {currentYear} Marketing Nova. All rights reserved.</p><div className="flex gap-5"><a href="#home">Privacy</a><a href="#home">Terms</a></div></div></div>
       </footer>
